@@ -1,5 +1,13 @@
 # ULA Network Studio Pro Android v1.0.0
 
+![CI](https://github.com/ula24-03/ula-network-studio-pro/actions/workflows/ci.yml/badge.svg)
+![Release](https://img.shields.io/github/v/release/ula24-03/ula-network-studio-pro)
+![Downloads](https://img.shields.io/github/downloads/ula24-03/ula-network-studio-pro/total)
+![Stars](https://img.shields.io/github/stars/ula24-03/ula-network-studio-pro)
+
+[📥 Download Android APK](https://github.com/ula24-03/ula-network-studio-pro/releases/latest)
+
+
 12 ekranli original mobil dizayn va oflayn ta'limiy tarmoq modeli.
 
 ## APK
