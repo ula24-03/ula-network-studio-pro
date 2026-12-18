@@ -1,0 +1,26 @@
+{
+  "apk": "ULA-Network-Studio-Pro-v1.0.0.apk",
+  "bytes": 476984,
+  "sha256": "4abb1cb1566711a2b4ae50497476abbd86b08d461807ff904a8148f6875f78e3",
+  "apk_v2_signature": "verified RSA signature and full-content digest",
+  "certificate": "O=ULA,CN=ULA Network Studio Development",
+  "certificate_sha256": "740f7ffa97249f46291948bf572be6e2b51123e39a2c8c84b6e0c4720ca7c37a",
+  "manifest": {
+    "package": "uz.ula.networkstudio.pro",
+    "version": "1.0.0",
+    "minSdk": 26,
+    "targetSdk": 34,
+    "permissions": []
+  },
+  "dex": {
+    "class": "Luz/ula/networkstudio/pro/MainActivity;",
+    "methods": 22,
+    "defined": [
+      "<init>",
+      "onCreate"
+    ],
+    "dex_bytes": 1744
+  },
+  "zip_crc": "OK",
+  "android_install_test": "not performed"
+}

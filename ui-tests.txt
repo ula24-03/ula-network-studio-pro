@@ -1,0 +1,21 @@
+PASS route home
+PASS route projects
+PASS route new
+PASS route topology
+PASS route router
+PASS route switch
+PASS route pc
+PASS route cli
+PASS route inspector
+PASS route events
+PASS route labs
+PASS route settings
+PASS add & remove
+PASS Ethernet + Fiber link
+PASS realtime ping
+PASS simulation queue
+PASS CLI config
+PASS local project save
+PASS VLAN template
+PASS empty topology configuration
+20 UI state/markup checks passed (not Android UI)

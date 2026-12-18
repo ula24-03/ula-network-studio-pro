@@ -1,0 +1,25 @@
+PASS IPv4 strict parse
+PASS mask contiguous
+PASS subnet /24 and /26
+PASS LAN ICMP actual path
+PASS ARP request reply
+PASS cable removed
+PASS interface shutdown
+PASS invalid IP
+PASS duplicate IPv4
+PASS VLAN mismatch
+PASS VLAN switch port mismatch
+PASS VLAN same access
+PASS two subnet gateway routing
+PASS missing gateway
+PASS DHCP DORA
+PASS DHCP unique pool
+PASS DHCP disabled
+PASS DNS success
+PASS DNS unknown
+PASS HTTP response
+PASS HTTP no server
+PASS TCP handshake
+PASS UDP path
+PASS No network sockets
+24 engine checks passed

@@ -1,0 +1,11 @@
+{
+  "name": "ULA Network Studio Pro – Mobile",
+  "theme": "dark",
+  "colors": {"background":"#0B1220","surface":"#172B40","primary":"#38BDF8","success":"#22C55E","error":"#EF4444","warning":"#F59E0B","text":"#E9F2FB","muted":"#9BACC0","outline":"#263B51"},
+  "typography": {"primary":"Inter","terminalPreferred":"JetBrains Mono","terminalBundled":"DM Mono","body":13,"heading":24,"label":11},
+  "radiusDp": {"small":6,"medium":9,"large":13},
+  "spacingDp":[4,8,12,16,24],
+  "touchTargetRecommendedDp":48,
+  "framesPx":{"portrait":[1080,2400],"landscape":[2400,1080]},
+  "screens":["home","projects","new","topology","router","switch","pc","cli","inspector","events","labs","settings"]
+}

@@ -1,0 +1,6 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'uz.ula.networkstudio.pro'
+    compileSdk 35
+    defaultConfig { applicationId 'uz.ula.networkstudio.pro'; minSdk 26; targetSdk 34; versionCode 100; versionName '1.0.0' }
+}
